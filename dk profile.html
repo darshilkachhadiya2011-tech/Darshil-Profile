@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Darshil Profile</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+    radial-gradient(circle at top left,#3a0ca3,#050816 40%),
+    radial-gradient(circle at bottom right,#7209b7,#050816 40%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 15px;
+}
+
+.container{
+    width:100%;
+    max-width:900px;
+}
+
+.card{
+    display:flex;
+    align-items:center;
+    gap:25px;
+
+    margin-bottom:22px;
+    padding:25px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    box-shadow:
+    0 0 20px rgba(114,9,183,0.2),
+    inset 0 0 10px rgba(255,255,255,0.05);
+
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:
+    0 0 35px rgba(114,9,183,.5);
+}
+
+.icon{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#7b2cbf,#9d4edd);
+
+    color:white;
+    font-size:28px;
+}
+
+.info h4{
+    color:#b8b8b8;
+    font-size:14px;
+    letter-spacing:2px;
+    margin-bottom:8px;
+}
+
+.info p{
+    color:white;
+    font-size:24px;
+    font-weight:600;
+    line-height:1.5;
+}
+
+.title{
+    text-align:center;
+    color:white;
+    margin-bottom:35px;
+}
+
+.title h1{
+    font-size:42px;
+    background:linear-gradient(to right,#c77dff,#ffffff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+@media(max-width:700px){
+
+.card{
+    flex-direction:column;
+    text-align:center;
+}
+
+.info p{
+    font-size:18px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="title">
+<h1>Darshil Kachhadiya</h1>
+</div>
+
+<div class="card">
+<div class="icon">
+<i class="fas fa-user"></i>
+</div>
+<div class="info">
+<h4>FULL NAME</h4>
+<p>Darshil Hetalkumar Kachhadiya</p>
+</div>
+</div>
+
+<div class="card">
+<div class="icon">
+<i class="fas fa-phone"></i>
+</div>
+<div class="info">
+<h4>PHONE</h4>
+<p>Phone:+91 9328445556<br>Emergency:+91 8866226655</p>
+</div>
+</div>
+
+<div class="card">
+<div class="icon">
+<i class="fas fa-envelope"></i>
+</div>
+<div class="info">
+<h4>EMAIL</h4>
+<p>darshilk2026@gmail.com<br>darshilkachhadiya2011@gmail.com</p>
+</div>
+</div>
+
+<div class="card">
+<div class="icon">
+<i class="fas fa-location-dot"></i>
+</div>
+<div class="info">
+<h4>ADDRESS</h4>
+<p>M-804 Tivoli, Godrej Garden City, Gota, Ahmedabad, Gujarat -382470</p>
+</div>
+</div>
+
+<div class="card">
+<div class="icon">
+<i class="fas fa-graduation-cap"></i>
+</div>
+<div class="info">
+<h4>GRADE</h4>
+<p>10th B - NS</p>
+</div>
+</div>
+
+<div class="card">
+<div class="icon">
+<i class="fas fa-cake-candles"></i>
+</div>
+<div class="info">
+<h4>DATE OF BIRTH</h4>
+<p>21 July 2011</p>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
